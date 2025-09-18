@@ -1,0 +1,1 @@
+export const baseUrl = 'https://alnakheel-api.onrender.com'
